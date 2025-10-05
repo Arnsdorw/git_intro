@@ -1,2 +1,3 @@
 Wyatt Arnsdorf
-arnsdorw@oregonstate.du
+arnsdorw@oregonstate.edu
+blue
